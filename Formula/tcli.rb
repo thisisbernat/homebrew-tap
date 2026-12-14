@@ -1,30 +1,30 @@
 class Tcli < Formula
   desc "Microsoft Teams CLI using Teams web MSAL tokens"
   homepage "https://github.com/thisisbernat/tcli"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/thisisbernat/tcli/releases/download/v0.1.0/tcli-v0.1.0-darwin-arm64.tar.gz"
-      sha256 "da09d2b82daceb884870afbf512f4f1dd61b9831e52894adc17202648803a1e8"
+      url "https://github.com/thisisbernat/tcli/releases/download/v0.1.1/tcli-v0.1.1-darwin-arm64.tar.gz"
+      sha256 "8318293b9052b110eae6597fd2979b134a02e172dc1483fb6cce48ca097b952d"
     end
 
     on_intel do
-      url "https://github.com/thisisbernat/tcli/releases/download/v0.1.0/tcli-v0.1.0-darwin-x64.tar.gz"
-      sha256 "98804d0a1c9a0fec7b0b09dddd1a7600f3f8daa1aba485d811e1000080a95977"
+      url "https://github.com/thisisbernat/tcli/releases/download/v0.1.1/tcli-v0.1.1-darwin-x64.tar.gz"
+      sha256 "9b99c0670805fcb6f26c1a89641de347de4ce6b17af34f0efcc3e1fa7e1f09fc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thisisbernat/tcli/releases/download/v0.1.0/tcli-v0.1.0-linux-arm64.tar.gz"
-      sha256 "c9d07c87f2f137b8c65e7888a4fa05fe86b1c0160a6f08de79839987fc569bc6"
+      url "https://github.com/thisisbernat/tcli/releases/download/v0.1.1/tcli-v0.1.1-linux-arm64.tar.gz"
+      sha256 "a6f782e6dcf0fa34634897ab07f53453a4854cf38bb70538c734bf6ce50e4454"
     end
 
     on_intel do
-      url "https://github.com/thisisbernat/tcli/releases/download/v0.1.0/tcli-v0.1.0-linux-x64.tar.gz"
-      sha256 "4c3d8761b453f75df83fcdf6342e875a26ec2b669badeaaafd178637c623f61f"
+      url "https://github.com/thisisbernat/tcli/releases/download/v0.1.1/tcli-v0.1.1-linux-x64.tar.gz"
+      sha256 "744224779b545751e1c90fe96fcf5ecd15890bf61b20d179335b6eda4b60fbca"
     end
   end
 
