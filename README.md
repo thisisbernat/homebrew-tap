@@ -5,12 +5,12 @@ Homebrew formulae for tools by [@thisisbernat](https://github.com/thisisbernat).
 ## Usage
 
 ```bash
-brew install thisisbernat/tap/tcli
+brew install thisisbernat/tap/teams-cli
 ```
 
 Or tap first:
 
 ```bash
 brew tap thisisbernat/tap
-brew install tcli
+brew install teams-cli
 ```
